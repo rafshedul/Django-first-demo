@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>product</title>
+    <style>
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 30px auto;
+        }
+        th, td {
+            border: 1px solid #555;
+            padding: 8px 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="text-align:center;">Information List</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>name</th>
+                <th>price</th>
+                <th>description</th>
+                <th>stock</th>
+                <th>category</th>
+                
+            </tr>
+        </thead>
+        <tbody>
+            {% for i in Product %}
+            <tr>
+                <td>{{ i.name }}</td>
+                <td>{{ i.price }}</td>
+                <td>{{i.descroption }}</td>
+                <td>{{ i.stock }}</td>
+                <td>{{i.category}}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>
